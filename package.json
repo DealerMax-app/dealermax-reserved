@@ -1,0 +1,16 @@
+{
+  "name": "dealermax",
+  "version": "0.0.1",
+  "description": "Name reserved by DealerMAX (Azure S.r.l.). The official DealerMAX SDK is published as \"partnermax\". Do NOT install third-party packages named \"dealermax\".",
+  "keywords": ["dealermax", "reserved", "placeholder", "automotive"],
+  "homepage": "https://developers.dealermax.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DealerMax-app/dealermax-reserved.git"
+  },
+  "author": "Azure S.r.l. (DealerMAX) <support@dealermax.app>",
+  "license": "MIT",
+  "private": false,
+  "main": "index.js",
+  "files": ["index.js", "README.md"]
+}
